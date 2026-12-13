@@ -37,6 +37,8 @@ novel-builder.js
 樹里「ではさっそく、このツールの使い方……というか、まずはNode.jsプロジェクトとして小説を執筆する方法について解説していこう」  
 絵子「お願いします」
 
+※ Node.js 環境の作成や `package.json` の編集を始める前に、1章分の Markdown 原稿で校正結果や原稿用紙換算枚数を先に試したい場合は、[ブラウザ上で Web小説ビルダー の校正と原稿用紙換算を試す](https://socialistic.ai/ja/skill/novel-builder-50bdde?utm_source=github&utm_medium=readme&utm_campaign=20261206-non-english-novel-writing&utm_content=hyperlink)こともできます（環境変数や外部連携は不要です）。
+
 ### 準備
 
 #### Node.jsをインストールする
